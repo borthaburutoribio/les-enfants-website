@@ -633,5 +633,7 @@ section { padding: 96px 0; }
 
 /* Marca de agua Tranquera Digital */
 .tranquera-mark { text-align: center; margin-top: 22px; }
-.tranquera-mark a { color: rgba(255, 255, 255, 0.28); font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; transition: color .2s; }
-.tranquera-mark a:hover { color: rgba(255, 255, 255, 0.55); }
+.tranquera-mark a { display: inline-flex; align-items: center; gap: 7px; color: rgba(255, 255, 255, 0.3); font-size: 0.7rem; letter-spacing: 0.08em; text-decoration: none; transition: color .2s; }
+.tranquera-mark a:hover { color: rgba(255, 255, 255, 0.6); text-decoration: none; }
+.tranquera-mark svg { width: 13px; height: 14px; }
+.tranquera-mark b { font-weight: 700; }
